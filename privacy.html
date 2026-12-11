@@ -8,8 +8,9 @@
 <p>The SPLIT MINDS uploader is a personal tool used only by the owner of the SPLIT MINDS YouTube channel. It uses the
 YouTube API Services to upload that channel's own videos and set their publish times.</p>
 <h2>What it accesses</h2>
-<p>With the channel owner's permission (Google sign-in, scope <code>youtube.upload</code>), it uploads video files,
-titles and descriptions that the owner wrote. It does not read, collect or store data about any other person.</p>
+<p>With the channel owner's permission (Google sign-in), it uses two scopes: <code>youtube.upload</code> to upload
+video files, titles and descriptions that the owner wrote, and <code>youtube.readonly</code> only to show the name of
+the signed-in channel so the owner can check it's the right one. It does not read, collect or store data about any other person.</p>
 <h2>What it stores</h2>
 <p>Only an OAuth sign-in token and the IDs of videos it uploaded, saved on the owner's own computer. Nothing is sold,
 shared or sent anywhere except to YouTube.</p>
